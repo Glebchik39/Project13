@@ -84,7 +84,7 @@ bool Book::Linel_poisk()
 	}
 
 	if (!found) {
-		cout << "Book not found in the list." << endl;
+		throw "Book not found in the list.";
 	}
 	return found;
 }
@@ -104,7 +104,7 @@ bool Book::Linel_poisk_in_janr()
 	}
 
 	if (!found) {
-		cout << "Book not found in the list." << endl;
+		throw "Book not found in the list.";
 	}
 	return found;
 }
@@ -124,7 +124,7 @@ bool Book::Linel_poisk_in_author()
 	}
 
 	if (!found) {
-		cout << "Book not found in the list." << endl;
+		throw "Book not found in the list.";
 	}
 	return found;
 }
